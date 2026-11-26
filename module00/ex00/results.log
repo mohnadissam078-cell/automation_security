@@ -1,0 +1,7 @@
+Input: 200 ; Result: SUCCESS
+Input: 404 ; Result: CLIENT_ERROR
+Input: 300 ; Result: OTHER
+Input: 199 ; Result: OTHER
+Input: شؤ ; Result: WRONG INPUT
+Input: abc ; Result: WRONG INPUT
+Input: 899 ; Result: invalid input
