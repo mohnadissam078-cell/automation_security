@@ -11,5 +11,5 @@ for line in sys.stdin:
        warn += 1
       elif word == "ERROR":
        error +=1
-print(f"INFO={info},WARN={warn},ERROR={error}")
+print(f"INFO={info} WARN={warn} ERROR={error}")
        
