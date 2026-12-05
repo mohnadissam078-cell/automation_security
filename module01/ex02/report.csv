@@ -1,0 +1,5 @@
+service,count
+api,3
+auth,2
+database,3
+web,4

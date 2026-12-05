@@ -1,0 +1,13 @@
+service,status
+web,ok
+api,fail
+web,fail
+database,ok
+api,ok
+web,ok
+auth,fail
+database,fail
+api,fail
+auth,ok
+web,fail
+database,ok
