@@ -1,0 +1,10 @@
+INFO Server started successfully
+DEBUG Loading configuration
+ERROR disk space is full
+INFO User logged in
+WARNING High memory usage
+ERROR connection failed
+DEBUG Checking database
+INFO Request completed
+ERROR database unavailable
+WARNING Slow response detected
