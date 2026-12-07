@@ -1,0 +1,63 @@
+
+[
+    {
+        "service": "web",
+        "level": "ERROR",
+        "message": "Connection timeout",
+        "timestamp": "2026-12-06 08:15:00"
+    },
+    {
+        "service": "api",
+        "level": "INFO",
+        "message": "Request received",
+        "timestamp": "2026-12-06 08:16:00"
+    },
+    {
+        "service": "web",
+        "level": "ERROR",
+        "message": "Database connection failed",
+        "timestamp": "2026-12-06 08:17:00"
+    },
+    {
+        "service": "database",
+        "level": "WARNING",
+        "message": "High memory usage",
+        "timestamp": "2026-12-06 08:18:00"
+    },
+    {
+        "service": "api",
+        "level": "ERROR",
+        "message": "Invalid request",
+        "timestamp": "2026-12-06 08:19:00"
+    },
+    {
+        "service": "web",
+        "level": "INFO",
+        "message": "User logged in",
+        "timestamp": "2026-12-06 08:20:00"
+    },
+    {
+        "service": "database",
+        "level": "ERROR",
+        "message": "Query execution failed",
+        "timestamp": "2026-12-06 08:21:00"
+    },
+    {
+        "service": "api",
+        "level": "ERROR",
+        "message": "Internal server error",
+        "timestamp": "2026-12-06 08:22:00"
+    },
+    {
+        "service": "authentication",
+        "level": "ERROR",
+        "message": "Authentication failed",
+        "timestamp": "2026-12-06 08:23:00"
+    },
+    {
+        "service": "authentication",
+        "level": "INFO",
+        "message": "Login successful",
+        "timestamp": "2026-12-06 08:24:00"
+    }
+]
